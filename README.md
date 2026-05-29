@@ -1,6 +1,6 @@
 # Hey, I’m William 
 
-I’m a recent CS graduate from Old Dominion University. I like building **clean, reliable services**—the kind that are easy to maintain, easy to scale, and pleasant to use.
+I’m a recent CS graduate from Old Dominion University. I like building **clean, reliable services** the kind that are easy to maintain, easy to scale, and pleasant to use.
 
 ### What I build
 
